@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use securepass-bench, please cite it as below."
+title: "securepass-bench: a benchmark for redacting payment, personal and health data from phone calls in English and Spanish"
+type: software
+authors:
+  - name: "Autessa, Inc."
+version: 1.0.0
+date-released: 2026-11-21
+license: Apache-2.0
+repository-code: "https://github.com/Autessa-Inc/securepass-bench"
+keywords:
+  - benchmark
+  - redaction
+  - PCI DSS
+  - PHI
+  - PII
+  - speech recognition
+  - call recordings
+  - Spanish

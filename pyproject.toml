@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "securepass-bench"
+version = "1.0.0"
+description = "Open benchmark for redaction of payment, personal and health data in phone calls, in English and Spanish."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+requires-python = ">=3.11"
+authors = [{ name = "Autessa, Inc." }]
+keywords = ["benchmark", "redaction", "pci", "phi", "pii", "speech", "call recording", "spanish", "asr"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Multimedia :: Sound/Audio :: Speech",
+    "Intended Audience :: Science/Research",
+]
+dependencies = [
+    "numpy>=1.26",
+]
+
+[project.optional-dependencies]
+aws = ["boto3>=1.35"]
+test = ["pytest>=8"]
+
+[project.urls]
+Homepage = "https://github.com/Autessa-Inc/securepass-bench"
+Repository = "https://github.com/Autessa-Inc/securepass-bench"
+Issues = "https://github.com/Autessa-Inc/securepass-bench/issues"
+
+[project.scripts]
+securepass-bench = "securepass_bench.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

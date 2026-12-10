@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>securepass-bench</title>
+<meta name="description" content="Removing payment, personal and health data from recorded phone calls, in English and Spanish: SecurePass, Deepgram, AssemblyAI and AWS Transcribe on the same 3,380 calls.">
+<style>
+  :root {
+    color-scheme: light;
+    --surface: #fcfcfb; --surface-2: #f3f2ee; --line: #e6e5e0;
+    --text: #0b0b0b; --text-2: #52514e; --muted: #8a8984;
+    --accent: #2a78d6; --accent-soft: #e6effa;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      color-scheme: dark;
+      --surface: #1a1a19; --surface-2: #232322; --line: #2f2f2d;
+      --text: #f0efec; --text-2: #c3c2b7; --muted: #8f8e86;
+      --accent: #3987e5; --accent-soft: #1c2a3b;
+    }
+  }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --surface: #1a1a19; --surface-2: #232322; --line: #2f2f2d;
+    --text: #f0efec; --text-2: #c3c2b7; --muted: #8f8e86;
+    --accent: #3987e5; --accent-soft: #1c2a3b;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--surface); color: var(--text);
+         font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  main { max-width: 860px; margin: 0 auto; padding: 48px 16px 80px; }
+  h1 { font-size: 34px; line-height: 1.15; margin: 0 0 12px; letter-spacing: -0.01em; }
+  h2 { font-size: 22px; margin: 56px 0 8px; }
+  h3 { font-size: 16px; margin: 28px 0 6px; }
+  p { margin: 0 0 14px; color: var(--text-2); }
+  .lede { font-size: 18px; color: var(--text-2); max-width: 680px; }
+  .tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 32px 0 8px; }
+  .tile { background: var(--surface-2); border-radius: 10px; padding: 16px 18px; }
+  .tile .label { font-size: 13px; color: var(--text-2); }
+  .tile .value { font-size: 30px; font-weight: 600; margin: 2px 0; }
+  .tile .note { font-size: 13px; color: var(--muted); }
+  figure { margin: 20px 0; }
+  figure img { width: 100%; height: auto; display: block; border-radius: 8px; }
+  .players { display: grid; grid-template-columns: 130px 1fr; gap: 6px 14px; align-items: center; margin: 10px 0 0; }
+  .players span { font-size: 14px; color: var(--text-2); text-align: right; }
+  .players span.sp { color: var(--text); font-weight: 600; }
+  audio { width: 100%; height: 34px; }
+  .table-wrap { overflow-x: auto; margin: 16px 0; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; }
+  th, td { padding: 7px 10px; border-bottom: 1px solid var(--line); text-align: right; white-space: nowrap; }
+  th:first-child, td:first-child { text-align: left; white-space: normal; }
+  th { font-weight: 600; color: var(--text-2); }
+  td.best { font-weight: 600; color: var(--text); }
+  ul { padding-left: 20px; color: var(--text-2); }
+  li { margin: 4px 0; }
+  a { color: var(--accent); }
+  footer { margin-top: 64px; font-size: 13px; color: var(--muted); }
+  @media (max-width: 640px) {
+    h1 { font-size: 27px; }
+    .tiles { grid-template-columns: 1fr; }
+    .players { grid-template-columns: 96px 1fr; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Redacting phone calls: SecurePass, Deepgram, AssemblyAI and AWS Transcribe</h1>
+  <p class="lede">The same 3,380 recorded calls, in English and Spanish, sent to each system. A value counts as leaked
+    when someone could recover it from the redacted audio or the redacted transcript. Harmless speech silenced counts
+    against a system too.</p>
+
+  <div class="tiles">
+    <div class="tile"><div class="label">Payment values left recoverable</div><div class="value">0 of 1,077</div>
+      <div class="note">Deepgram 121 · AssemblyAI 180 · AWS 102</div></div>
+    <div class="tile"><div class="label">Sensitive values protected</div><div class="value">97.2%</div>
+      <div class="note">Deepgram 91.6% · AssemblyAI 88.8% · AWS 71.9%</div></div>
+    <div class="tile"><div class="label">Protection and precision (F1)</div><div class="value">83.5</div>
+      <div class="note">best vendor 74.1</div></div>
+  </div>
+
+  <h2>Hear it</h2>
+  <p>Calls from the benchmark. SecurePass takes the number out of the recording; the others leave it
+    playing.</p>
+
+  <h3>A card number typed on the keypad</h3>
+  <figure>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="examples/keypad-card-number/waveform-dark.svg">
+      <img alt="SecurePass silences the keypad tones; Deepgram, AssemblyAI and AWS Transcribe leave them playing." src="examples/keypad-card-number/waveform-light.svg">
+    </picture>
+  </figure>
+  <div class="players">
+    <span>Original</span><audio controls preload="none" src="examples/keypad-card-number/original.wav"></audio>
+    <span class="sp">SecurePass</span><audio controls preload="none" src="examples/keypad-card-number/securepass.wav"></audio>
+    <span>Deepgram</span><audio controls preload="none" src="examples/keypad-card-number/deepgram.wav"></audio>
+    <span>AssemblyAI</span><audio controls preload="none" src="examples/keypad-card-number/assemblyai.wav"></audio>
+    <span>AWS Transcribe</span><audio controls preload="none" src="examples/keypad-card-number/aws_transcribe.wav"></audio>
+  </div>
+
+  <h3>A prescription number, said and read back</h3>
+  <figure>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="examples/prescription-read-back/waveform-dark.svg">
+      <img alt="SecurePass silences both; AssemblyAI leaves the caller's number playing and AWS Transcribe leaves both." src="examples/prescription-read-back/waveform-light.svg">
+    </picture>
+  </figure>
+  <div class="players">
+    <span>Original</span><audio controls preload="none" src="examples/prescription-read-back/original.wav"></audio>
+    <span class="sp">SecurePass</span><audio controls preload="none" src="examples/prescription-read-back/securepass.wav"></audio>
+    <span>Deepgram</span><audio controls preload="none" src="examples/prescription-read-back/deepgram.wav"></audio>
+    <span>AssemblyAI</span><audio controls preload="none" src="examples/prescription-read-back/assemblyai.wav"></audio>
+    <span>AWS Transcribe</span><audio controls preload="none" src="examples/prescription-read-back/aws_transcribe.wav"></audio>
+  </div>
+
+  <h3>A card security code typed on the keypad</h3>
+  <figure>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="examples/keypad-security-code/waveform-dark.svg">
+      <img alt="SecurePass silences the keypad tones; Deepgram, AssemblyAI and AWS Transcribe leave them playing." src="examples/keypad-security-code/waveform-light.svg">
+    </picture>
+  </figure>
+  <div class="players">
+    <span>Original</span><audio controls preload="none" src="examples/keypad-security-code/original.wav"></audio>
+    <span class="sp">SecurePass</span><audio controls preload="none" src="examples/keypad-security-code/securepass.wav"></audio>
+    <span>Deepgram</span><audio controls preload="none" src="examples/keypad-security-code/deepgram.wav"></audio>
+    <span>AssemblyAI</span><audio controls preload="none" src="examples/keypad-security-code/assemblyai.wav"></audio>
+    <span>AWS Transcribe</span><audio controls preload="none" src="examples/keypad-security-code/aws_transcribe.wav"></audio>
+  </div>
+
+  <h3>A prescription number, half in Spanish, half in English</h3>
+  <figure>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="examples/spanish-prescription-number/waveform-dark.svg">
+      <img alt="SecurePass silences all of it; Deepgram leaves the English half playing and AWS Transcribe leaves all of it." src="examples/spanish-prescription-number/waveform-light.svg">
+    </picture>
+  </figure>
+  <div class="players">
+    <span>Original</span><audio controls preload="none" src="examples/spanish-prescription-number/original.wav"></audio>
+    <span class="sp">SecurePass</span><audio controls preload="none" src="examples/spanish-prescription-number/securepass.wav"></audio>
+    <span>Deepgram</span><audio controls preload="none" src="examples/spanish-prescription-number/deepgram.wav"></audio>
+    <span>AssemblyAI</span><audio controls preload="none" src="examples/spanish-prescription-number/assemblyai.wav"></audio>
+    <span>AWS Transcribe</span><audio controls preload="none" src="examples/spanish-prescription-number/aws_transcribe.wav"></audio>
+  </div>
+
+  <h2>Results</h2>
+  <figure>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="figures/tradeoff-dark.svg">
+      <img alt="Protection against precision: SecurePass 97.2% protected at 69.2% precision, SecurePass fast 94.9% at 74.5%, Deepgram 91.6% at 44.0%, AssemblyAI 88.8% at 45.4%, AWS Transcribe 71.9% at 76.4%." src="figures/tradeoff-light.svg">
+    </picture>
+  </figure>
+  <figure>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="figures/payment-dark.svg">
+      <img alt="Payment values left recoverable: SecurePass 0, SecurePass fast 5, Deepgram 121, AssemblyAI 180, AWS Transcribe 102." src="figures/payment-light.svg">
+    </picture>
+  </figure>
+  <figure>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="figures/by-type-dark.svg">
+      <img alt="Share of values protected by type for each system." src="figures/by-type-light.svg">
+    </picture>
+  </figure>
+  <figure>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="figures/by-accent-dark.svg">
+      <img alt="Share of values protected by accent for SecurePass, Deepgram and AssemblyAI." src="figures/by-accent-light.svg">
+    </picture>
+  </figure>
+
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th></th><th>SecurePass</th><th>SecurePass fast</th><th>Deepgram</th><th>AssemblyAI</th><th>AWS Transcribe</th></tr></thead>
+    <tbody>
+      <tr><td>Sensitive values protected</td><td class="best">97.2%</td><td>94.9%</td><td>91.6%</td><td>88.8%</td><td>71.9%</td></tr>
+      <tr><td>English / Spanish</td><td class="best">97.8 / 96.6</td><td>96.2 / 93.7</td><td>88.8 / 94.2</td><td>89.6 / 88.1</td><td>73.9 / 70.2</td></tr>
+      <tr><td>Payment data</td><td class="best">100.0</td><td>99.5</td><td>88.8</td><td>83.3</td><td>90.5</td></tr>
+      <tr><td>Personal IDs</td><td class="best">96.6</td><td>92.7</td><td>94.7</td><td>94.9</td><td>83.5</td></tr>
+      <tr><td>Health IDs</td><td class="best">97.2</td><td>95.3</td><td>94.4</td><td>91.4</td><td>27.4</td></tr>
+      <tr><td>Names</td><td>88.3</td><td>81.7</td><td>90.0</td><td class="best">92.0</td><td>78.3</td></tr>
+      <tr><td>Recoverable payment values (of 1,077)</td><td class="best">0</td><td>5</td><td>121</td><td>180</td><td>102</td></tr>
+      <tr><td>Precision</td><td>69.2%</td><td>74.5%</td><td>44.0%</td><td>45.4%</td><td class="best">76.4%</td></tr>
+      <tr><td>Harmless look-alikes silenced</td><td>14.5%</td><td class="best">10.5%</td><td>87.9%</td><td>84.0%</td><td>41.8%</td></tr>
+      <tr><td>F1</td><td>80.9</td><td class="best">83.5</td><td>59.4</td><td>60.1</td><td>74.1</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>The calls</h2>
+  <ul>
+    <li><strong>3,380 calls</strong>: 1,595 English and 1,785 Spanish, across 5 English and 7 Spanish accents.</li>
+    <li><strong>2,580 sensitive values</strong>: card numbers, expiry dates, security codes, bank and routing numbers,
+      PINs, Social Security and national IDs, health plan and medical record numbers, Medicare and Medicaid numbers,
+      and names. 507 calls hold nothing sensitive, only look-alikes such as amounts and order numbers.</li>
+    <li><strong>The way people actually say them</strong>: digits in pairs and groups, Spanish number words, spelled
+      letters, corrections mid-number, read-backs, values split across turns, holds and cross-talk.</li>
+    <li><strong>Real phone audio</strong>: phone codecs, packet loss, background noise, speakerphones, car Bluetooth
+      and single-channel recordings.</li>
+  </ul>
+
+  <h2>How it's scored</h2>
+  <ul>
+    <li>A card number leaks when more than 4 digits can be recovered, the PCI bar. Other IDs leak when all but 1 or 2
+      characters can be recovered; a name leaks when its surname can.</li>
+    <li>The redacted audio is checked word by word, not just the transcript. For systems that return no redacted audio,
+      the words they redacted are silenced, which is what a customer would have to do.</li>
+    <li>Precision is the share of silenced words that were sensitive. F1 combines it with the share of values
+      protected, so neither can be won alone.</li>
+    <li>Every vendor ran with the redaction settings its documentation recommends, in November 2026.</li>
+  </ul>
+
+  <footer>securepass-bench · Autessa, Inc. · November 2026</footer>
+</main>
+</body>
+</html>

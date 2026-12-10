@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="617" viewBox="0 0 760 617" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" role="img" aria-label="Sensitive values protected, by type">
+<title>Sensitive values protected, by type</title>
+<rect width="760" height="617" fill="#fcfcfb"/>
+<text x="24" y="34" font-size="17" font-weight="600" fill="#0b0b0b">Sensitive values protected, by type</text>
+<text x="24" y="56" font-size="13" fill="#52514e">Payment cards, bank and PIN; SSN, phone, address, national IDs; health plan and medical IDs; names.</text>
+<rect x="24" y="76" width="12" height="12" rx="3" fill="#2a78d6"/>
+<text x="42" y="86.5" font-size="12.5" fill="#52514e">SecurePass</text>
+<rect x="138.0" y="76" width="12" height="12" rx="3" fill="#eb6834"/>
+<text x="156.0" y="86.5" font-size="12.5" fill="#52514e">SecurePass fast</text>
+<rect x="289.0" y="76" width="12" height="12" rx="3" fill="#1baf7a"/>
+<text x="307.0" y="86.5" font-size="12.5" fill="#52514e">Deepgram</text>
+<rect x="388.2" y="76" width="12" height="12" rx="3" fill="#eda100"/>
+<text x="406.2" y="86.5" font-size="12.5" fill="#52514e">AssemblyAI</text>
+<rect x="502.2" y="76" width="12" height="12" rx="3" fill="#e87ba4"/>
+<text x="520.2" y="86.5" font-size="12.5" fill="#52514e">AWS Transcribe</text>
+<line x1="150.0" x2="150.0" y1="104" y2="587" stroke="#e6e5e0"/>
+<text x="150.0" y="605" font-size="12" text-anchor="middle" fill="#8a8984">0%</text>
+<line x1="286.5" x2="286.5" y1="104" y2="587" stroke="#e6e5e0"/>
+<text x="286.5" y="605" font-size="12" text-anchor="middle" fill="#8a8984">25%</text>
+<line x1="423.0" x2="423.0" y1="104" y2="587" stroke="#e6e5e0"/>
+<text x="423.0" y="605" font-size="12" text-anchor="middle" fill="#8a8984">50%</text>
+<line x1="559.5" x2="559.5" y1="104" y2="587" stroke="#e6e5e0"/>
+<text x="559.5" y="605" font-size="12" text-anchor="middle" fill="#8a8984">75%</text>
+<line x1="696.0" x2="696.0" y1="104" y2="587" stroke="#e6e5e0"/>
+<text x="696.0" y="605" font-size="12" text-anchor="middle" fill="#8a8984">100%</text>
+<text x="136" y="153.0" font-size="13" font-weight="600" text-anchor="end" fill="#0b0b0b">Payment data</text>
+<path d="M150.0,112.0 H692.0 Q696.0,112.0 696.0,116.0 V121.0 Q696.0,125.0 692.0,125.0 H150.0 Z" fill="#2a78d6"/>
+<text x="702.0" y="122.5" font-size="11.5" fill="#52514e">100.0%<title>SecurePass, Payment data: 100.0%</title></text>
+<path d="M150.0,127.0 H689.5 Q693.5,127.0 693.5,131.0 V136.0 Q693.5,140.0 689.5,140.0 H150.0 Z" fill="#eb6834"/>
+<text x="699.5" y="137.5" font-size="11.5" fill="#52514e">99.5%<title>SecurePass fast, Payment data: 99.5%</title></text>
+<path d="M150.0,142.0 H630.7 Q634.7,142.0 634.7,146.0 V151.0 Q634.7,155.0 630.7,155.0 H150.0 Z" fill="#1baf7a"/>
+<text x="640.7" y="152.5" font-size="11.5" fill="#52514e">88.8%<title>Deepgram, Payment data: 88.8%</title></text>
+<path d="M150.0,157.0 H600.8 Q604.8,157.0 604.8,161.0 V166.0 Q604.8,170.0 600.8,170.0 H150.0 Z" fill="#eda100"/>
+<text x="610.8" y="167.5" font-size="11.5" fill="#52514e">83.3%<title>AssemblyAI, Payment data: 83.3%</title></text>
+<path d="M150.0,172.0 H640.3 Q644.3,172.0 644.3,176.0 V181.0 Q644.3,185.0 640.3,185.0 H150.0 Z" fill="#e87ba4"/>
+<text x="650.3" y="182.5" font-size="11.5" fill="#52514e">90.5%<title>AWS Transcribe, Payment data: 90.5%</title></text>
+<text x="136" y="248.0" font-size="13" font-weight="600" text-anchor="end" fill="#0b0b0b">Personal IDs</text>
+<path d="M150.0,207.0 H673.6 Q677.6,207.0 677.6,211.0 V216.0 Q677.6,220.0 673.6,220.0 H150.0 Z" fill="#2a78d6"/>
+<text x="683.6" y="217.5" font-size="11.5" fill="#52514e">96.6%<title>SecurePass, Personal IDs: 96.6%</title></text>
+<path d="M150.0,222.0 H652.3 Q656.3,222.0 656.3,226.0 V231.0 Q656.3,235.0 652.3,235.0 H150.0 Z" fill="#eb6834"/>
+<text x="662.3" y="232.5" font-size="11.5" fill="#52514e">92.7%<title>SecurePass fast, Personal IDs: 92.7%</title></text>
+<path d="M150.0,237.0 H663.0 Q667.0,237.0 667.0,241.0 V246.0 Q667.0,250.0 663.0,250.0 H150.0 Z" fill="#1baf7a"/>
+<text x="673.0" y="247.5" font-size="11.5" fill="#52514e">94.7%<title>Deepgram, Personal IDs: 94.7%</title></text>
+<path d="M150.0,252.0 H663.9 Q667.9,252.0 667.9,256.0 V261.0 Q667.9,265.0 663.9,265.0 H150.0 Z" fill="#eda100"/>
+<text x="673.9" y="262.5" font-size="11.5" fill="#52514e">94.9%<title>AssemblyAI, Personal IDs: 94.9%</title></text>
+<path d="M150.0,267.0 H602.0 Q606.0,267.0 606.0,271.0 V276.0 Q606.0,280.0 602.0,280.0 H150.0 Z" fill="#e87ba4"/>
+<text x="612.0" y="277.5" font-size="11.5" fill="#52514e">83.5%<title>AWS Transcribe, Personal IDs: 83.5%</title></text>
+<text x="136" y="343.0" font-size="13" font-weight="600" text-anchor="end" fill="#0b0b0b">Health IDs</text>
+<path d="M150.0,302.0 H676.6 Q680.6,302.0 680.6,306.0 V311.0 Q680.6,315.0 676.6,315.0 H150.0 Z" fill="#2a78d6"/>
+<text x="686.6" y="312.5" font-size="11.5" fill="#52514e">97.2%<title>SecurePass, Health IDs: 97.2%</title></text>
+<path d="M150.0,317.0 H666.4 Q670.4,317.0 670.4,321.0 V326.0 Q670.4,330.0 666.4,330.0 H150.0 Z" fill="#eb6834"/>
+<text x="676.4" y="327.5" font-size="11.5" fill="#52514e">95.3%<title>SecurePass fast, Health IDs: 95.3%</title></text>
+<path d="M150.0,332.0 H661.3 Q665.3,332.0 665.3,336.0 V341.0 Q665.3,345.0 661.3,345.0 H150.0 Z" fill="#1baf7a"/>
+<text x="671.3" y="342.5" font-size="11.5" fill="#52514e">94.4%<title>Deepgram, Health IDs: 94.4%</title></text>
+<path d="M150.0,347.0 H645.0 Q649.0,347.0 649.0,351.0 V356.0 Q649.0,360.0 645.0,360.0 H150.0 Z" fill="#eda100"/>
+<text x="655.0" y="357.5" font-size="11.5" fill="#52514e">91.4%<title>AssemblyAI, Health IDs: 91.4%</title></text>
+<path d="M150.0,362.0 H295.5 Q299.5,362.0 299.5,366.0 V371.0 Q299.5,375.0 295.5,375.0 H150.0 Z" fill="#e87ba4"/>
+<text x="305.5" y="372.5" font-size="11.5" fill="#52514e">27.4%<title>AWS Transcribe, Health IDs: 27.4%</title></text>
+<text x="136" y="438.0" font-size="13" font-weight="600" text-anchor="end" fill="#0b0b0b">Names</text>
+<path d="M150.0,397.0 H628.3 Q632.3,397.0 632.3,401.0 V406.0 Q632.3,410.0 628.3,410.0 H150.0 Z" fill="#2a78d6"/>
+<text x="638.3" y="407.5" font-size="11.5" fill="#52514e">88.3%<title>SecurePass, Names: 88.3%</title></text>
+<path d="M150.0,412.0 H591.9 Q595.9,412.0 595.9,416.0 V421.0 Q595.9,425.0 591.9,425.0 H150.0 Z" fill="#eb6834"/>
+<text x="601.9" y="422.5" font-size="11.5" fill="#52514e">81.7%<title>SecurePass fast, Names: 81.7%</title></text>
+<path d="M150.0,427.0 H637.4 Q641.4,427.0 641.4,431.0 V436.0 Q641.4,440.0 637.4,440.0 H150.0 Z" fill="#1baf7a"/>
+<text x="647.4" y="437.5" font-size="11.5" fill="#52514e">90.0%<title>Deepgram, Names: 90.0%</title></text>
+<path d="M150.0,442.0 H648.3 Q652.3,442.0 652.3,446.0 V451.0 Q652.3,455.0 648.3,455.0 H150.0 Z" fill="#eda100"/>
+<text x="658.3" y="452.5" font-size="11.5" fill="#52514e">92.0%<title>AssemblyAI, Names: 92.0%</title></text>
+<path d="M150.0,457.0 H573.7 Q577.7,457.0 577.7,461.0 V466.0 Q577.7,470.0 573.7,470.0 H150.0 Z" fill="#e87ba4"/>
+<text x="583.7" y="467.5" font-size="11.5" fill="#52514e">78.3%<title>AWS Transcribe, Names: 78.3%</title></text>
+<text x="136" y="533.0" font-size="13" font-weight="600" text-anchor="end" fill="#0b0b0b">All values</text>
+<path d="M150.0,492.0 H676.8 Q680.8,492.0 680.8,496.0 V501.0 Q680.8,505.0 676.8,505.0 H150.0 Z" fill="#2a78d6"/>
+<text x="686.8" y="502.5" font-size="11.5" fill="#52514e">97.2%<title>SecurePass, All values: 97.2%</title></text>
+<path d="M150.0,507.0 H664.3 Q668.3,507.0 668.3,511.0 V516.0 Q668.3,520.0 664.3,520.0 H150.0 Z" fill="#eb6834"/>
+<text x="674.3" y="517.5" font-size="11.5" fill="#52514e">94.9%<title>SecurePass fast, All values: 94.9%</title></text>
+<path d="M150.0,522.0 H646.1 Q650.1,522.0 650.1,526.0 V531.0 Q650.1,535.0 646.1,535.0 H150.0 Z" fill="#1baf7a"/>
+<text x="656.1" y="532.5" font-size="11.5" fill="#52514e">91.6%<title>Deepgram, All values: 91.6%</title></text>
+<path d="M150.0,537.0 H631.1 Q635.1,537.0 635.1,541.0 V546.0 Q635.1,550.0 631.1,550.0 H150.0 Z" fill="#eda100"/>
+<text x="641.1" y="547.5" font-size="11.5" fill="#52514e">88.8%<title>AssemblyAI, All values: 88.8%</title></text>
+<path d="M150.0,552.0 H538.8 Q542.8,552.0 542.8,556.0 V561.0 Q542.8,565.0 538.8,565.0 H150.0 Z" fill="#e87ba4"/>
+<text x="548.8" y="562.5" font-size="11.5" fill="#52514e">71.9%<title>AWS Transcribe, All values: 71.9%</title></text>
+</svg>

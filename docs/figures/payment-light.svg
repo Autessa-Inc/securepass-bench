@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="237" viewBox="0 0 760 237" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" role="img" aria-label="Payment values left recoverable (lower is better)">
+<title>Payment values left recoverable (lower is better)</title>
+<rect width="760" height="237" fill="#fcfcfb"/>
+<text x="24" y="34" font-size="17" font-weight="600" fill="#0b0b0b">Payment values left recoverable (lower is better)</text>
+<text x="24" y="56" font-size="13" fill="#52514e">Of 1,077 card numbers, expiry dates, security codes, bank accounts, routing numbers and PINs.</text>
+<rect x="24" y="76" width="12" height="12" rx="3" fill="#2a78d6"/>
+<text x="42" y="86.5" font-size="12.5" fill="#52514e">SecurePass</text>
+<rect x="138.0" y="76" width="12" height="12" rx="3" fill="#eb6834"/>
+<text x="156.0" y="86.5" font-size="12.5" fill="#52514e">SecurePass fast</text>
+<rect x="289.0" y="76" width="12" height="12" rx="3" fill="#1baf7a"/>
+<text x="307.0" y="86.5" font-size="12.5" fill="#52514e">Deepgram</text>
+<rect x="388.2" y="76" width="12" height="12" rx="3" fill="#eda100"/>
+<text x="406.2" y="86.5" font-size="12.5" fill="#52514e">AssemblyAI</text>
+<rect x="502.2" y="76" width="12" height="12" rx="3" fill="#e87ba4"/>
+<text x="520.2" y="86.5" font-size="12.5" fill="#52514e">AWS Transcribe</text>
+<line x1="150.0" x2="150.0" y1="104" y2="207" stroke="#e6e5e0"/>
+<text x="150.0" y="225" font-size="12" text-anchor="middle" fill="#8a8984">0</text>
+<line x1="286.5" x2="286.5" y1="104" y2="207" stroke="#e6e5e0"/>
+<text x="286.5" y="225" font-size="12" text-anchor="middle" fill="#8a8984">50</text>
+<line x1="423.0" x2="423.0" y1="104" y2="207" stroke="#e6e5e0"/>
+<text x="423.0" y="225" font-size="12" text-anchor="middle" fill="#8a8984">100</text>
+<line x1="559.5" x2="559.5" y1="104" y2="207" stroke="#e6e5e0"/>
+<text x="559.5" y="225" font-size="12" text-anchor="middle" fill="#8a8984">150</text>
+<line x1="696.0" x2="696.0" y1="104" y2="207" stroke="#e6e5e0"/>
+<text x="696.0" y="225" font-size="12" text-anchor="middle" fill="#8a8984">200</text>
+<text x="136" y="153.0" font-size="13" font-weight="600" text-anchor="end" fill="#0b0b0b">Recoverable</text>
+
+<text x="156.0" y="122.5" font-size="11.5" fill="#52514e">0<title>SecurePass, Recoverable: 0</title></text>
+<path d="M150.0,127.0 H159.7 Q163.7,127.0 163.7,131.0 V136.0 Q163.7,140.0 159.7,140.0 H150.0 Z" fill="#eb6834"/>
+<text x="169.7" y="137.5" font-size="11.5" fill="#52514e">5<title>SecurePass fast, Recoverable: 5</title></text>
+<path d="M150.0,142.0 H476.3 Q480.3,142.0 480.3,146.0 V151.0 Q480.3,155.0 476.3,155.0 H150.0 Z" fill="#1baf7a"/>
+<text x="486.3" y="152.5" font-size="11.5" fill="#52514e">121<title>Deepgram, Recoverable: 121</title></text>
+<path d="M150.0,157.0 H637.4 Q641.4,157.0 641.4,161.0 V166.0 Q641.4,170.0 637.4,170.0 H150.0 Z" fill="#eda100"/>
+<text x="647.4" y="167.5" font-size="11.5" fill="#52514e">180<title>AssemblyAI, Recoverable: 180</title></text>
+<path d="M150.0,172.0 H424.5 Q428.5,172.0 428.5,176.0 V181.0 Q428.5,185.0 424.5,185.0 H150.0 Z" fill="#e87ba4"/>
+<text x="434.5" y="182.5" font-size="11.5" fill="#52514e">102<title>AWS Transcribe, Recoverable: 102</title></text>
+</svg>

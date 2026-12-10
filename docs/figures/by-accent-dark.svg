@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="506" viewBox="0 0 760 506" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" role="img" aria-label="Sensitive values protected, by accent">
+<title>Sensitive values protected, by accent</title>
+<rect width="760" height="506" fill="#1a1a19"/>
+<text x="24" y="34" font-size="17" font-weight="600" fill="#f0efec">Sensitive values protected, by accent</text>
+<text x="24" y="56" font-size="13" fill="#c3c2b7">5 English and 7 Spanish accents. SecurePass fast and AWS Transcribe are in the table.</text>
+<circle cx="30" cy="82" r="6" fill="#3987e5"/>
+<text x="42" y="86.5" font-size="12.5" fill="#c3c2b7">SecurePass</text>
+<circle cx="144.0" cy="82" r="6" fill="#199e70"/>
+<text x="156.0" y="86.5" font-size="12.5" fill="#c3c2b7">Deepgram</text>
+<circle cx="243.2" cy="82" r="6" fill="#c98500"/>
+<text x="255.2" y="86.5" font-size="12.5" fill="#c3c2b7">AssemblyAI</text>
+<line x1="280.0" x2="280.0" y1="104" y2="472" stroke="#2f2f2d"/>
+<text x="280.0" y="492" font-size="12" text-anchor="middle" fill="#8f8e86">80%</text>
+<line x1="500.0" x2="500.0" y1="104" y2="472" stroke="#2f2f2d"/>
+<text x="500.0" y="492" font-size="12" text-anchor="middle" fill="#8f8e86">90%</text>
+<line x1="720.0" x2="720.0" y1="104" y2="472" stroke="#2f2f2d"/>
+<text x="720.0" y="492" font-size="12" text-anchor="middle" fill="#8f8e86">100%</text>
+<line x1="170" x2="720" y1="127.0" y2="127.0" stroke="#2f2f2d"/>
+<text x="156" y="131.5" font-size="13" text-anchor="end" fill="#f0efec">General American</text>
+<circle cx="495.2" cy="127.0" r="6" fill="#c98500" stroke="#1a1a19" stroke-width="2"><title>AssemblyAI, General American: 89.8%</title></circle>
+<circle cx="445.9" cy="127.0" r="6" fill="#199e70" stroke="#1a1a19" stroke-width="2"><title>Deepgram, General American: 87.5%</title></circle>
+<circle cx="663.7" cy="127.0" r="6" fill="#3987e5" stroke="#1a1a19" stroke-width="2"><title>SecurePass, General American: 97.4%</title></circle>
+<line x1="170" x2="720" y1="157.0" y2="157.0" stroke="#2f2f2d"/>
+<text x="156" y="161.5" font-size="13" text-anchor="end" fill="#f0efec">Southern US</text>
+<circle cx="450.7" cy="157.0" r="6" fill="#c98500" stroke="#1a1a19" stroke-width="2"><title>AssemblyAI, Southern US: 87.8%</title></circle>
+<circle cx="414.6" cy="157.0" r="6" fill="#199e70" stroke="#1a1a19" stroke-width="2"><title>Deepgram, Southern US: 86.1%</title></circle>
+<circle cx="693.2" cy="157.0" r="6" fill="#3987e5" stroke="#1a1a19" stroke-width="2"><title>SecurePass, Southern US: 98.8%</title></circle>
+<line x1="170" x2="720" y1="187.0" y2="187.0" stroke="#2f2f2d"/>
+<text x="156" y="191.5" font-size="13" text-anchor="end" fill="#f0efec">African American</text>
+<circle cx="509.0" cy="187.0" r="6" fill="#c98500" stroke="#1a1a19" stroke-width="2"><title>AssemblyAI, African American: 90.4%</title></circle>
+<circle cx="529.0" cy="187.0" r="6" fill="#199e70" stroke="#1a1a19" stroke-width="2"><title>Deepgram, African American: 91.3%</title></circle>
+<circle cx="679.7" cy="187.0" r="6" fill="#3987e5" stroke="#1a1a19" stroke-width="2"><title>SecurePass, African American: 98.2%</title></circle>
+<line x1="170" x2="720" y1="217.0" y2="217.0" stroke="#2f2f2d"/>
+<text x="156" y="221.5" font-size="13" text-anchor="end" fill="#f0efec">Indian English</text>
+<circle cx="534.3" cy="217.0" r="6" fill="#c98500" stroke="#1a1a19" stroke-width="2"><title>AssemblyAI, Indian English: 91.6%</title></circle>
+<circle cx="534.3" cy="217.0" r="6" fill="#199e70" stroke="#1a1a19" stroke-width="2"><title>Deepgram, Indian English: 91.6%</title></circle>
+<circle cx="664.3" cy="217.0" r="6" fill="#3987e5" stroke="#1a1a19" stroke-width="2"><title>SecurePass, Indian English: 97.5%</title></circle>
+<line x1="170" x2="720" y1="247.0" y2="247.0" stroke="#2f2f2d"/>
+<text x="156" y="251.5" font-size="13" text-anchor="end" fill="#f0efec">Filipino English</text>
+<circle cx="465.7" cy="247.0" r="6" fill="#c98500" stroke="#1a1a19" stroke-width="2"><title>AssemblyAI, Filipino English: 88.4%</title></circle>
+<circle cx="456.0" cy="247.0" r="6" fill="#199e70" stroke="#1a1a19" stroke-width="2"><title>Deepgram, Filipino English: 88.0%</title></circle>
+<circle cx="661.3" cy="247.0" r="6" fill="#3987e5" stroke="#1a1a19" stroke-width="2"><title>SecurePass, Filipino English: 97.3%</title></circle>
+<line x1="170" x2="720" y1="277.0" y2="277.0" stroke="#2f2f2d"/>
+<text x="156" y="281.5" font-size="13" text-anchor="end" fill="#f0efec">Mexican</text>
+<circle cx="478.9" cy="277.0" r="6" fill="#c98500" stroke="#1a1a19" stroke-width="2"><title>AssemblyAI, Mexican: 89.0%</title></circle>
+<circle cx="589.3" cy="277.0" r="6" fill="#199e70" stroke="#1a1a19" stroke-width="2"><title>Deepgram, Mexican: 94.1%</title></circle>
+<circle cx="639.7" cy="277.0" r="6" fill="#3987e5" stroke="#1a1a19" stroke-width="2"><title>SecurePass, Mexican: 96.4%</title></circle>
+<line x1="170" x2="720" y1="307.0" y2="307.0" stroke="#2f2f2d"/>
+<text x="156" y="311.5" font-size="13" text-anchor="end" fill="#f0efec">Caribbean</text>
+<circle cx="443.2" cy="307.0" r="6" fill="#c98500" stroke="#1a1a19" stroke-width="2"><title>AssemblyAI, Caribbean: 87.4%</title></circle>
+<circle cx="574.4" cy="307.0" r="6" fill="#199e70" stroke="#1a1a19" stroke-width="2"><title>Deepgram, Caribbean: 93.4%</title></circle>
+<circle cx="647.2" cy="307.0" r="6" fill="#3987e5" stroke="#1a1a19" stroke-width="2"><title>SecurePass, Caribbean: 96.7%</title></circle>
+<line x1="170" x2="720" y1="337.0" y2="337.0" stroke="#2f2f2d"/>
+<text x="156" y="341.5" font-size="13" text-anchor="end" fill="#f0efec">Central American</text>
+<circle cx="431.8" cy="337.0" r="6" fill="#c98500" stroke="#1a1a19" stroke-width="2"><title>AssemblyAI, Central American: 86.9%</title></circle>
+<circle cx="568.2" cy="337.0" r="6" fill="#199e70" stroke="#1a1a19" stroke-width="2"><title>Deepgram, Central American: 93.1%</title></circle>
+<circle cx="644.1" cy="337.0" r="6" fill="#3987e5" stroke="#1a1a19" stroke-width="2"><title>SecurePass, Central American: 96.5%</title></circle>
+<line x1="170" x2="720" y1="367.0" y2="367.0" stroke="#2f2f2d"/>
+<text x="156" y="371.5" font-size="13" text-anchor="end" fill="#f0efec">Andean</text>
+<circle cx="462.8" cy="367.0" r="6" fill="#c98500" stroke="#1a1a19" stroke-width="2"><title>AssemblyAI, Andean: 88.3%</title></circle>
+<circle cx="605.8" cy="367.0" r="6" fill="#199e70" stroke="#1a1a19" stroke-width="2"><title>Deepgram, Andean: 94.8%</title></circle>
+<circle cx="648.5" cy="367.0" r="6" fill="#3987e5" stroke="#1a1a19" stroke-width="2"><title>SecurePass, Andean: 96.8%</title></circle>
+<line x1="170" x2="720" y1="397.0" y2="397.0" stroke="#2f2f2d"/>
+<text x="156" y="401.5" font-size="13" text-anchor="end" fill="#f0efec">Rioplatense</text>
+<circle cx="454.2" cy="397.0" r="6" fill="#c98500" stroke="#1a1a19" stroke-width="2"><title>AssemblyAI, Rioplatense: 87.9%</title></circle>
+<circle cx="624.3" cy="397.0" r="6" fill="#199e70" stroke="#1a1a19" stroke-width="2"><title>Deepgram, Rioplatense: 95.7%</title></circle>
+<circle cx="635.1" cy="397.0" r="6" fill="#3987e5" stroke="#1a1a19" stroke-width="2"><title>SecurePass, Rioplatense: 96.1%</title></circle>
+<line x1="170" x2="720" y1="427.0" y2="427.0" stroke="#2f2f2d"/>
+<text x="156" y="431.5" font-size="13" text-anchor="end" fill="#f0efec">Castilian</text>
+<circle cx="453.4" cy="427.0" r="6" fill="#c98500" stroke="#1a1a19" stroke-width="2"><title>AssemblyAI, Castilian: 87.9%</title></circle>
+<circle cx="567.5" cy="427.0" r="6" fill="#199e70" stroke="#1a1a19" stroke-width="2"><title>Deepgram, Castilian: 93.1%</title></circle>
+<circle cx="624.7" cy="427.0" r="6" fill="#3987e5" stroke="#1a1a19" stroke-width="2"><title>SecurePass, Castilian: 95.7%</title></circle>
+<line x1="170" x2="720" y1="457.0" y2="457.0" stroke="#2f2f2d"/>
+<text x="156" y="461.5" font-size="13" text-anchor="end" fill="#f0efec">US Spanish</text>
+<circle cx="475.6" cy="457.0" r="6" fill="#c98500" stroke="#1a1a19" stroke-width="2"><title>AssemblyAI, US Spanish: 88.9%</title></circle>
+<circle cx="607.1" cy="457.0" r="6" fill="#199e70" stroke="#1a1a19" stroke-width="2"><title>Deepgram, US Spanish: 94.9%</title></circle>
+<circle cx="682.4" cy="457.0" r="6" fill="#3987e5" stroke="#1a1a19" stroke-width="2"><title>SecurePass, US Spanish: 98.3%</title></circle>
+</svg>
